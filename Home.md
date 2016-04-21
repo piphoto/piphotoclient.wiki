@@ -6,6 +6,6 @@ Welcome to the piphotoclient wiki, where we keep user generated content and cont
 * [Linux distribution](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3) - For this project we are going to use Arch Linux. Although others can be used, e.g. [Rasbian](https://www.raspbian.org/FrontPage). 
 * [Elixir programming language](http://elixir-lang.org/) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications.
 * [gPhoto2](http://gphoto.sourceforge.net/) - gPhoto2 is a free, redistributable, ready to use set of digital camera software applications for Unix-like systems, written by a whole team of dedicated volunteers around the world. It supports more than 2100 cameras.
-* [dcraw](http://www.cybercom.net/~dcoffin/dcraw/) - Decoding raw digital photos in Linux
+* [dcraw](http://www.cybercom.net/~dcoffin/dcraw/) - Decoding raw digital photos in Linux.
 * [libvips](http://www.vips.ecs.soton.ac.uk/index.php?title=Libvips) - libvips is a fully demand-driven, threaded image processing library with no image size limits and with good support for colour. It is mature and documented.
 
